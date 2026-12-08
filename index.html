@@ -6,7 +6,7 @@
     <title>Haodong Yan Homepage</title>
     <meta
       name="description"
-      content="Haodong Yan Homepage. PhD student at HKUST (Guangzhou) working on Robotics and Physical AI."
+      content="Haodong Yan Homepage. PhD student at HKUST (Guangzhou) working on Robotics, Physical AI, and Robot-Use Agents (RUA)."
     />
     <meta name="author" content="Haodong Yan" />
     <meta name="robots" content="index, follow" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Haodong Yan Homepage" />
     <meta
       property="og:description"
-      content="Homepage of Haodong Yan, PhD student at HKUST (Guangzhou), working on Robotics and Physical AI."
+      content="Homepage of Haodong Yan, PhD student at HKUST (Guangzhou), working on Robotics, Physical AI, and Robot-Use Agents (RUA)."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://haodong-yan.github.io/" />
@@ -26,7 +26,7 @@
     <meta name="twitter:title" content="Haodong Yan Homepage" />
     <meta
       name="twitter:description"
-      content="PhD student at HKUST (Guangzhou) working on Robotics and Physical AI."
+      content="PhD student at HKUST (Guangzhou) working on Robotics, Physical AI, and Robot-Use Agents (RUA)."
     />
     <meta
       name="twitter:image"
@@ -85,7 +85,7 @@
 
         <div class="sidebar-section">
           <h2>Research</h2>
-          <p>Robotics and Physical AI</p>
+          <p>Robotics, Physical AI, and Robot-Use Agents (RUA)</p>
         </div>
 
         <div class="sidebar-section">
@@ -109,8 +109,8 @@
             where I work with <strong><a class="inline-link" href="https://sites.google.com/view/haoangli/homepage">Prof. Haoang Li</a></strong>
             in the IRPN Lab and am co-supervised by
             <strong><a class="inline-link" href="https://www.yingcong.me/">Prof. Ying-Cong Chen</a></strong>.
-            My research interests lie in <strong>Robotics</strong> and
-            <strong>Physical AI</strong>.
+            My research interests lie in <strong>Robotics</strong>,
+            <strong>Physical AI</strong>, and <strong>Robot-Use Agents (RUA)</strong>.
           </p>
           <p>
             Before starting my PhD, I received an M.Eng. in Mechanical Engineering
@@ -124,6 +124,10 @@
         <section id="news" class="section">
           <h2>News</h2>
           <ul class="news-list">
+            <li>
+              <span>Dec 2026</span>
+              <div>Released <a href="https://roboterax.github.io/Fast-RUA/">Fast-RUA</a> as a core contributor, an open-source real-time Robot-Use Agent with sub-second tool calls, reaching <strong>88.76%</strong> on LIBERO after online RL post-training and transferring zero-shot to real-world tasks.</div>
+            </li>
             <li>
               <span>Oct 2026</span>
               <div>Released <a href="https://robert-gyj.github.io/video-prediction-policy-2/">VPP2</a> as a co-first author. VPP2 reached <strong>#1 overall on the <a href="https://robodojo-benchmark.com/leaderboard">RoboDojo-Sim leaderboard</a></strong> on Oct 8, with a score of 39.26 and a 32.26% success rate.</div>
@@ -141,6 +145,28 @@
 
         <section id="publications" class="section">
           <h2>Selected Publications</h2>
+
+          <article class="publication">
+            <h3>Fast-RUA: Post-Training a Real-Time Robot-Use Agent</h3>
+            <p class="authors">
+              Yanjiang Guo*, <strong>Haodong Yan</strong>*, Zhide Zhong*, Tun Ban, Jingyue Gao, Xiang Ji, Chenxin Liu, Yichen Liu, Qingzhou Lu, Yibo Ma, Chengming Shi, Qingyuan Yang, Puzhen Yuan, Shunkai Zhou, Xiang Zhu, Haoang Li, Jianyu Chen (* core contribution)
+            </p>
+            <p class="venue">arXiv 2026</p>
+            <p class="summary">
+              An open-source, locally deployable real-time Robot-Use Agent that pairs dedicated 3D perception tools with concise-reasoning SFT and online simulation RL to achieve sub-second tool calls, 88.76% success on LIBERO, and zero-shot real-world execution on long-horizon manipulation tasks.
+            </p>
+            <p class="pub-links">
+              <a href="https://arxiv.org/abs/2612.06021">Paper</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href="https://roboterax.github.io/Fast-RUA/">Project</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href="https://github.com/roboterax/Fast-RUA">Code</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href="https://huggingface.co/collections/Haodong082399/fast-rua-6b13c0b0edd1cd05b2ad2935">Models</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <a href="https://huggingface.co/datasets/Haodong082399/Fast-RUA-SFT-Action">Dataset</a>
+            </p>
+          </article>
 
           <article class="publication">
             <h3>Video Prediction Policy 2: Predict Better, Act Better</h3>
